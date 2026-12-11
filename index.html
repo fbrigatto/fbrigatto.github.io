@@ -51,6 +51,23 @@
   footer { background:#0c2a4a; color:#c9d6e4; padding:28px 0; font-size:14px; }
   footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
   footer a { color:#fff; }
+  .menu-cli { position:relative; }
+  .menu-cli > button { border:0; cursor:pointer; font-family:inherit; display:inline-flex; align-items:center; gap:7px; }
+  .menu-cli .seta { display:inline-block; width:7px; height:7px; border-right:2px solid #fff; border-bottom:2px solid #fff; transform:rotate(45deg); margin:-3px 0 0 2px; transition:transform .15s; }
+  .menu-cli.aberto .seta { transform:rotate(-135deg); margin-top:3px; }
+  .menu-pop { display:none; position:absolute; right:0; top:calc(100% + 10px); width:300px; background:#fff; border:1px solid var(--borda); border-radius:10px; padding:6px; box-shadow:0 10px 28px rgba(18,59,102,.16); z-index:50; text-align:left; }
+  .menu-cli.aberto .menu-pop { display:block; }
+  .menu-pop::before { content:""; position:absolute; top:-7px; right:24px; width:12px; height:12px; background:#fff; border-left:1px solid var(--borda); border-top:1px solid var(--borda); transform:rotate(45deg); }
+  nav .menu-pop a { display:flex !important; gap:12px; align-items:flex-start; padding:10px; border-radius:8px; color:var(--cinza); }
+  nav .menu-pop a:hover, nav .menu-pop a:focus { background:var(--claro); outline:none; }
+  .menu-pop .ic { width:36px; height:36px; border-radius:8px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+  .menu-pop .ic svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .menu-pop .t1 { display:block; font-weight:bold; font-size:14px; color:var(--azul); }
+  .menu-pop .t2 { display:block; font-size:12px; color:#5e6670; margin-top:2px; line-height:1.4; }
+  .menu-pop .tit { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:#7a828c; padding:8px 10px 2px; }
+  .menu-pop .sp { height:1px; background:var(--borda); margin:4px 8px; }
+  .menu-pop .rod { font-size:11px; color:#7a828c; padding:6px 10px 4px; }
+  @media (max-width:760px) { .menu-pop { width:min(300px, calc(100vw - 24px)); } }
   @media (max-width:760px) { .sobre { grid-template-columns:1fr; } .hero h1 { font-size:30px; } nav a:not(.btn) { display:none; } header img { height:46px; } }
 </style>
 </head>
@@ -63,7 +80,17 @@
       <a href="#servicos">Serviços</a>
       <a href="#sobre">Sobre</a>
       <a href="#contato">Contato</a>
-      <a class="btn" href="sistema/">Área do cliente</a>
+      <div class="menu-cli" id="menuCli">
+        <button class="btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="menuPop">Área do cliente <span class="seta" aria-hidden="true"></span></button>
+        <div class="menu-pop" id="menuPop" role="menu">
+          <a role="menuitem" href="sistema/?p=solicitar&amp;org=org1"><span class="ic" style="background:#e6f1fb;color:#123b66"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M12 11v6M9 14h6"/></svg></span><span><span class="t1">Solicitar treinamento</span><span class="t2">Novo cliente ou já cliente: peça um treinamento ou cotação</span></span></a>
+          <div class="sp"></div><div class="tit">Entrar no sistema</div>
+          <a role="menuitem" href="sistema/"><span class="ic" style="background:#f3f6f9;color:#363b40"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/></svg></span><span><span class="t1">Cliente cadastrado</span><span class="t2">Acompanhe suas solicitações e turmas</span></span></a>
+          <a role="menuitem" href="sistema/"><span class="ic" style="background:#eaf3de;color:#27500a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 9L12 5 2 9l10 4 10-4v6"/><path d="M6 10.6V16a6 3 0 0 0 12 0v-5.4"/></svg></span><span><span class="t1">Instrutor</span><span class="t2">Agenda, listas de presença e certificados</span></span></a>
+          <a role="menuitem" href="sistema/"><span class="ic" style="background:#faeeda;color:#633806"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h4v8H3zM10 9h4v12h-4zM17 4h4v17h-4z"/></svg></span><span><span class="t1">Gestor</span><span class="t2">Painel, cotações, agenda e configurações</span></span></a>
+          <div class="rod">Acesso seguro · FBrigatto Treinamentos</div>
+        </div>
+      </div>
     </nav>
   </div>
 </header>
@@ -136,5 +163,12 @@
   </div>
 </footer>
 <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
+<script>
+(function(){var m=document.getElementById('menuCli');if(!m)return;var b=m.querySelector('button');
+function abre(v){m.classList.toggle('aberto',v);b.setAttribute('aria-expanded',v?'true':'false');}
+b.addEventListener('click',function(e){e.stopPropagation();abre(!m.classList.contains('aberto'));});
+document.addEventListener('click',function(e){if(!m.contains(e.target))abre(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){abre(false);b.focus();}});})();
+</script>
 </body>
 </html>
