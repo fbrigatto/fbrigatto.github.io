@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestão de Treinamentos – FBrigatto</title>
+<style>
+  html, body { margin:0; height:100%; overflow:hidden; background:#fff; }
+  iframe { border:0; width:100%; height:100%; display:block; }
+</style>
+</head>
+<body>
+<iframe id="app" title="Gestão de Treinamentos – FBrigatto" allow="clipboard-read; clipboard-write"></iframe>
+<script>
+  // Sistema hospedado no Google Apps Script; esta página só o exibe com o endereço da FBrigatto.
+  // Os parâmetros do link (?p=solicitar, ?p=presenca, ?p=resposta, ?aba=...) são repassados ao sistema.
+  var APP = 'https://script.google.com/macros/s/AKfycbyoZutKWFthN396XokFXbrBt4ZX5X8HGE9s42-bAZFr-CR_yCbzw3w9d3oy42rumdK7Pw/exec';
+  document.getElementById('app').src = APP + (location.search || '');
+</script>
+</body>
+</html>
