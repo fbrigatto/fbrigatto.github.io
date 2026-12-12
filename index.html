@@ -60,6 +60,8 @@
   footer { background:var(--uni2); border-top:4px solid var(--uni); color:#e4e5ea; padding:28px 0; font-size:14px; }
   footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
   footer a { color:#fff; }
+  footer .ver { color:#cfd1d8; font-size:13px; }
+  footer .ver .pw { color:#a9acb6; font-size:11px; font-style:italic; letter-spacing:.02em; }
   .menu-cli { position:relative; }
   .menu-cli > button { border:0; cursor:pointer; font-family:inherit; display:inline-flex; align-items:center; gap:7px; }
   .menu-cli .seta { display:inline-block; width:7px; height:7px; border-right:2px solid #fff; border-bottom:2px solid #fff; transform:rotate(45deg); margin:-3px 0 0 2px; transition:transform .15s; }
@@ -128,6 +130,7 @@
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_decisao"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Tomada de Decisão na Operação</h3><p>Análise de cenários, gestão de riscos e decisões seguras na operação do sistema elétrico.</p><span class="sol">Solicitar este treinamento →</span></a>
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_setor_basico"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Setor Elétrico – Noções Básicas</h3><p>Estrutura do setor elétrico brasileiro: geração, transmissão, distribuição, agentes e regulação.</p><span class="sol">Solicitar este treinamento →</span></a>
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_tempo_real"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Operação em Tempo Real</h3><p>Rotinas do centro de operação, sistemas SCADA, OMS e ADMS, manobras e comunicação operacional.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_fluxo"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Fluxo de Processos</h3><p>Mapeamento e avaliação de processos, documentação, definição de KPIs e implantação com melhoria contínua.</p><span class="sol">Solicitar este treinamento →</span></a>
       <div class="card sob"><span class="ch">sob medida</span><h3>Treinamentos sob medida</h3><p>Conteúdo adaptado à realidade da sua empresa e às normas internas de segurança. Escolha a modalidade para solicitar a cotação:</p><div class="mods"><a href="sistema/?p=solicitar&amp;org=org1&amp;tipo=treinamento&amp;sob=1&amp;mod=incompany">In company →</a><a href="sistema/?p=solicitar&amp;org=org1&amp;tipo=treinamento&amp;sob=1&amp;mod=online">On-line →</a></div></div>
     </div>
   </div>
@@ -136,7 +139,7 @@
 <section id="servicos" class="alt">
   <div class="wrap">
     <h2>Serviços</h2>
-    <p class="sub">Apoio técnico para concessionárias, transmissoras, prestadoras de serviço e empresas do setor elétrico. A cotação é feita por instalação (subestações e linhas de transmissão), não por hora: escolha um ou mais serviços no mesmo pedido.</p>
+    <p class="sub">Apoio técnico para concessionárias, transmissoras, prestadoras de serviço e empresas do setor elétrico. A cotação é feita por instalação (subestações e linhas de transmissão) e, no Fluxo de Processos, por processo – não por hora. Escolha um ou mais serviços no mesmo pedido.</p>
     <div class="grid g3">
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=sv_asbuilt"><span class="ch">por instalação</span><h3>As Built de instalação</h3><p>Levantamento e atualização dos desenhos e documentos conforme construído.</p><span class="sol">Solicitar cotação →</span></a>
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=sv_manual"><span class="ch">por instalação</span><h3>Manual de instalação</h3><p>Manual da instalação com características, arranjos e orientações de operação e manutenção.</p><span class="sol">Solicitar cotação →</span></a>
@@ -149,6 +152,7 @@
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=sv_fisc"><span class="ch">por instalação</span><h3>Fiscalização de obra</h3><p>Fiscalização de obras de redes, subestações e linhas, com registro e relatório.</p><span class="sol">Solicitar cotação →</span></a>
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=sv_consult"><span class="ch">por instalação</span><h3>Consultoria técnica</h3><p>Apoio técnico especializado em operação e engenharia de distribuição e transmissão.</p><span class="sol">Solicitar cotação →</span></a>
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=sv_cert"><span class="ch">por instalação</span><h3>Certificação operacional</h3><p>Avaliação de competência para certificação operacional, conforme os procedimentos de rede do ONS.</p><span class="sol">Solicitar cotação →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=proc"><span class="ch">por processo</span><h3>Fluxo de Processos</h3><p>Definição/avaliação dos processos, elaboração da documentação, definição de KPIs e implantação. Escolha as etapas; a cotação é feita por processo.</p><span class="sol">Solicitar cotação →</span></a>
     </div>
     <p style="margin-top:22px"><a class="btn" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico">Solicitar cotação de serviços</a></p>
   </div>
@@ -177,7 +181,7 @@
 <footer>
   <div class="wrap">
     <div>© <span id="ano"></span> FBrigatto Consultoria &amp; Treinamentos · CNPJ 66.806.596/0001-20</div>
-    <div><a href="sistema/">Área do cliente</a></div>
+    <div class="ver">Agendador de Treinamentos · V0 · versão 33 (12/12/2026) <span class="pw">· powered by FBrigatto</span></div>
   </div>
 </footer>
 <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
