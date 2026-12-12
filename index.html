@@ -42,6 +42,13 @@
   a.card.link:hover { border-color:var(--azul2); box-shadow:0 6px 18px rgba(18,59,102,.15); transform:translateY(-2px); }
   a.card.link .ch { align-self:flex-start; }
   .grid.g3 { grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); }
+  .card .ch .pres { font-weight:normal; color:#6b7f95; }
+  .card.sob .mods { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  .card.sob .mods a { flex:1; min-width:120px; text-align:center; padding:8px 10px; border:1px solid var(--azul2); border-radius:8px; color:var(--azul2); font-weight:bold; font-size:14px; text-decoration:none; }
+  .card.sob .mods a:hover { background:var(--azul2); color:#fff; }
+  .card.sob { display:flex; flex-direction:column; }
+  .card.sob p { flex:1; }
+  .card.sob .ch { align-self:flex-start; }
   .card .sol { display:inline-block; margin-top:14px; font-weight:bold; font-size:14px; color:var(--azul2); }
   .sobre p { max-width:860px; }
   .sobre ul { margin:0; padding-left:20px; }
@@ -108,17 +115,18 @@
 <section id="treinamentos">
   <div class="wrap">
     <h2>Treinamentos</h2>
-    <p class="sub">Turmas fechadas para a sua empresa, com lista de presença, avaliação e certificado. Clique no treinamento para solicitar.</p>
+    <p class="sub">Turmas fechadas e presenciais para a sua empresa, com lista de presença, avaliação e certificado. Clique no treinamento para solicitar.</p>
     <div class="grid g3">
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_nr10"><span class="ch">40 horas</span><h3>NR-10 Básico</h3><p>Segurança em instalações e serviços em eletricidade.</p><span class="sol">Solicitar este treinamento →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_sep"><span class="ch">40 horas</span><h3>NR-10 SEP</h3><p>Segurança no Sistema Elétrico de Potência e em suas proximidades.</p><span class="sol">Solicitar este treinamento →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_nr35"><span class="ch">8 horas</span><h3>NR-35</h3><p>Trabalho em altura: planejamento, riscos, medidas de proteção e resgate.</p><span class="sol">Solicitar este treinamento →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_lider"><span class="ch">16 horas</span><h3>Líder do Trabalho – Distribuição</h3><p>Papel do líder na preparação, execução e segurança das atividades em campo.</p><span class="sol">Solicitar este treinamento →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_lider_isa"><span class="ch">48 horas</span><h3>Líder de Trabalho</h3><p>Manual unificado de procedimentos, aterramento móvel temporário (AMT) e requisitos de atividades críticas.</p><span class="sol">Solicitar este treinamento →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_fh_isa"><span class="ch">16 horas</span><h3>Fatores Humanos</h3><p>Fatores humanos na segurança operacional e na tomada de decisão.</p><span class="sol">Solicitar este treinamento →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_decisao"><span class="ch">16 horas</span><h3>Tomada de Decisão na Operação</h3><p>Análise de cenários, gestão de riscos e decisões seguras na operação do sistema elétrico.</p><span class="sol">Solicitar este treinamento →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_setor_basico"><span class="ch">16 horas</span><h3>Setor Elétrico – Noções Básicas</h3><p>Estrutura do setor elétrico brasileiro: geração, transmissão, distribuição, agentes e regulação.</p><span class="sol">Solicitar este treinamento →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_tempo_real"><span class="ch">16 horas</span><h3>Operação em Tempo Real</h3><p>Rotinas do centro de operação, sistemas SCADA, OMS e ADMS, manobras e comunicação operacional.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_nr10"><span class="ch">40 horas<span class="pres"> · presencial</span></span><h3>NR-10 Básico</h3><p>Segurança em instalações e serviços em eletricidade.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_sep"><span class="ch">40 horas<span class="pres"> · presencial</span></span><h3>NR-10 SEP</h3><p>Segurança no Sistema Elétrico de Potência e em suas proximidades.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_nr35"><span class="ch">8 horas<span class="pres"> · presencial</span></span><h3>NR-35</h3><p>Trabalho em altura: planejamento, riscos, medidas de proteção e resgate.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_lider"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Líder do Trabalho – Distribuição</h3><p>Papel do líder na preparação, execução e segurança das atividades em campo.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_lider_isa"><span class="ch">48 horas<span class="pres"> · presencial</span></span><h3>Líder de Trabalho</h3><p>Manual unificado de procedimentos, aterramento móvel temporário (AMT) e requisitos de atividades críticas.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_fh_isa"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Fatores Humanos</h3><p>Fatores humanos na segurança operacional e na tomada de decisão.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_decisao"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Tomada de Decisão na Operação</h3><p>Análise de cenários, gestão de riscos e decisões seguras na operação do sistema elétrico.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_setor_basico"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Setor Elétrico – Noções Básicas</h3><p>Estrutura do setor elétrico brasileiro: geração, transmissão, distribuição, agentes e regulação.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tr=c_tempo_real"><span class="ch">16 horas<span class="pres"> · presencial</span></span><h3>Operação em Tempo Real</h3><p>Rotinas do centro de operação, sistemas SCADA, OMS e ADMS, manobras e comunicação operacional.</p><span class="sol">Solicitar este treinamento →</span></a>
+      <div class="card sob"><span class="ch">sob medida</span><h3>Treinamentos sob medida</h3><p>Conteúdo adaptado à realidade da sua empresa e às normas internas de segurança. Escolha a modalidade para solicitar a cotação:</p><div class="mods"><a href="sistema/?p=solicitar&amp;org=org1&amp;tipo=treinamento&amp;sob=1&amp;mod=incompany">In company →</a><a href="sistema/?p=solicitar&amp;org=org1&amp;tipo=treinamento&amp;sob=1&amp;mod=online">On-line →</a></div></div>
     </div>
   </div>
 </section>
@@ -139,7 +147,6 @@
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=sv_fisc"><span class="ch">por instalação</span><h3>Fiscalização de obra</h3><p>Fiscalização de obras de redes, subestações e linhas, com registro e relatório.</p><span class="sol">Solicitar cotação →</span></a>
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=sv_consult"><span class="ch">por instalação</span><h3>Consultoria técnica</h3><p>Apoio técnico especializado em operação e engenharia de distribuição e transmissão.</p><span class="sol">Solicitar cotação →</span></a>
       <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico&amp;sv=sv_cert"><span class="ch">por instalação</span><h3>Certificação operacional</h3><p>Avaliação de competência para certificação operacional, conforme os procedimentos de rede do ONS.</p><span class="sol">Solicitar cotação →</span></a>
-      <a class="card link" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=treinamento&amp;sob=1"><span class="ch">sob medida</span><h3>Treinamentos sob medida</h3><p>Conteúdo adaptado à realidade da sua empresa e às normas internas de segurança.</p><span class="sol">Solicitar este treinamento →</span></a>
     </div>
     <p style="margin-top:22px"><a class="btn" href="sistema/?p=solicitar&amp;org=org1&amp;tipo=servico">Solicitar cotação de serviços</a></p>
   </div>
