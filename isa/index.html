@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Certificação Operacional ISA – FBrigatto</title>
+<style>
+  html, body { margin:0; height:100%; overflow:hidden; background:#fff; }
+  iframe { border:0; width:100%; height:100%; display:block; }
+</style>
+</head>
+<body>
+<iframe id="app" title="Certificação Operacional ISA – FBrigatto" allow="clipboard-read; clipboard-write"></iframe>
+<script>
+  // Área exclusiva dos colaboradores ISA Energia Brasil (instância própria, hospedada no Google Apps Script da FBrigatto).
+  // Não aparece nos menus do site nem nos buscadores; o acesso é pelo endereço fbrigatto.github.io/isa/ com login.
+  var APP = 'https://script.google.com/macros/s/AKfycbwqa4jJlxO9iZeC7MczQ0qs5dmHIyApRdgGW0XgJpfe9JaRAtB5dRq929nY-cgv11t7Ig/exec';
+  document.getElementById('app').src = APP + (location.search || '');
+  // Tempo limite por inatividade: volta para a tela de entrada da área ISA
+  window.addEventListener('message', function (e) {
+    var h = ''; try { h = new URL(e.origin).hostname; } catch (x) {}
+    if (!/(\.googleusercontent\.com|script\.google\.com)$/.test(h)) return;
+    if (e.data && e.data.fb === 'site') location.href = '/isa/';
+  });
+</script>
+</body>
+</html>
