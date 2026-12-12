@@ -16,6 +16,12 @@
   // Os parâmetros do link (?p=solicitar, ?p=presenca, ?p=resposta, ?aba=...) são repassados ao sistema.
   var APP = 'https://script.google.com/macros/s/AKfycbyoZutKWFthN396XokFXbrBt4ZX5X8HGE9s42-bAZFr-CR_yCbzw3w9d3oy42rumdK7Pw/exec';
   document.getElementById('app').src = APP + (location.search || '');
+  // Botão "Voltar ao site" da tela de solicitação enviada
+  window.addEventListener('message', function (e) {
+    var h = ''; try { h = new URL(e.origin).hostname; } catch (x) {}
+    if (!/(\.googleusercontent\.com|script\.google\.com)$/.test(h)) return;
+    if (e.data && e.data.fb === 'site') location.href = '/';
+  });
 </script>
 </body>
 </html>
